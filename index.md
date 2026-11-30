@@ -22,7 +22,11 @@ Step-by-step guides with real sample output are in [guides](guides/README.md). P
 
 ## Free sample datasets
 
-Free 500-row samples (EU legislation, Norwegian aquaculture licences, Norwegian restaurant inspections) are planned on Hugging Face; links will appear here.
+Free 500-row samples on Hugging Face:
+
+- [EU legislation (EUR-Lex) sample](https://huggingface.co/datasets/gtmfm-data/eu-legislation-eurlex-sample)
+- [Norway aquaculture licences sample](https://huggingface.co/datasets/gtmfm-data/norway-aquaculture-licences-sample)
+- [Norway restaurant inspections sample](https://huggingface.co/datasets/gtmfm-data/norway-restaurant-inspections-sample)
 
 ## Licence and credits
 
