@@ -1,0 +1,16 @@
+title: Open Data APIs by GTMFM Data
+description: Clean JSON and CSV from official public data sources, with guides and Python examples.
+url: https://sofiajameson20-star.github.io
+baseurl: /open-data-apis
+theme: jekyll-theme-cayman
+plugins:
+  - jekyll-relative-links
+  - jekyll-readme-index
+  - jekyll-seo-tag
+  - jekyll-sitemap
+relative_links:
+  enabled: true
+  collections: false
+markdown: kramdown
+exclude:
+  - make_site.py
