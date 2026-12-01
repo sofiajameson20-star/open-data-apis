@@ -5,6 +5,9 @@ description: "List every Norwegian fish farm and salmon aquaculture licence from
 
 # How to get a list of every fish farm and salmon licence in Norway
 
+> Also published on dev.to: [How to get a list of every fish farm and salmon licence in Norway](https://dev.to/sofiajameson20star/how-to-get-a-list-of-every-fish-farm-and-salmon-licence-in-norway-13gf)
+
+
 Norway is the world's largest producer of farmed Atlantic salmon, and every farm needs a licence in **Akvakulturregisteret**, the public aquaculture register run by **Fiskeridirektoratet** (the Directorate of Fisheries). That makes it the authoritative list of who farms what, where, and at what capacity.
 
 ## What you can get
