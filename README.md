@@ -32,9 +32,38 @@ Free 500-row samples on Hugging Face:
 
 - dev.to: [GTMFM Data on dev.to](https://dev.to/sofiajameson20star)
 - Hashnode: [GTMFM Data on Hashnode](https://gtmfmdata.hashnode.dev), including [How to download all EU legislation as JSON](https://gtmfmdata.hashnode.dev/how-to-download-all-eu-legislation-as-json-regulations-directives-decisions)
+- Medium: [How to get Norwegian restaurant inspection results as CSV or JSON](https://medium.com/@gddcy6fs/how-to-get-norwegian-restaurant-inspection-results-mattilsynet-smilefjes-as-csv-or-json-377cf20b6b97)
 
 ## Licence and credits
 
 Code in this repository (the Python examples) is released under the [MIT licence](LICENSE). Data belongs to its publishers and keeps their licences: EUR-Lex / Publications Office of the EU (Decision 2011/833/EU), Mattilsynet (CC BY 4.0), Fiskeridirektoratet (NLOD 2.0), US state open-data portals, the Internet Archive and Mozilla AMO. Not affiliated with any of these organisations.
 
 Questions or requests: open an issue in this repository or on the Actor's Issues tab on Apify.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
