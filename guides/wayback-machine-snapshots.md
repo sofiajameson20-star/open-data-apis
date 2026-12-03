@@ -44,6 +44,8 @@ Cost: $0.01 per run plus $1 per 1,000 rows.
 
 Please use the Internet Archive politely, and consider donating at archive.org/donate.
 
+- dev.to: [How to list every Wayback Machine snapshot of a website (and export it to CSV)](https://dev.to/sofiajameson20star/how-to-list-every-wayback-machine-snapshot-of-a-website-and-export-it-to-csv-401i)
+
 ## Run it from Python
 
 A ready-to-run example is in [notebooks/internet_archive_wayback.py](../notebooks/internet_archive_wayback.py). It reads your token from the `APIFY_TOKEN` environment variable.
