@@ -31,6 +31,7 @@ Free 500-row samples on Hugging Face:
 ## Articles
 
 - dev.to: [GTMFM Data on dev.to](https://dev.to/sofiajameson20star)
+- awesome-legal-data: [EUR-Lex Scraper listing (pull request)](https://github.com/openlegaldata/awesome-legal-data/pull/88)
 - Hashnode: [GTMFM Data on Hashnode](https://gtmfmdata.hashnode.dev), including [How to download all EU legislation as JSON](https://gtmfmdata.hashnode.dev/how-to-download-all-eu-legislation-as-json-regulations-directives-decisions)
 - Medium: [How to get Norwegian restaurant inspection results as CSV or JSON](https://medium.com/@gddcy6fs/how-to-get-norwegian-restaurant-inspection-results-mattilsynet-smilefjes-as-csv-or-json-377cf20b6b97)
 
