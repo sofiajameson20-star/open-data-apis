@@ -5,6 +5,8 @@ description: "Get Firefox extension daily users, ratings, reviews, versions and 
 
 # How to get Firefox extension user counts, ratings and reviews
 
+> Also published on dev.to: [How to get Firefox extension user counts, ratings and reviews (AMO API guide)](https://dev.to/sofiajameson20star/how-to-get-firefox-extension-user-counts-ratings-and-reviews-amo-api-guide-1379)
+
 Whether you build browser extensions, invest in them or audit their permissions, you often need numbers: **how many daily users does an extension have, how is it rated, when was it last updated, and what permissions does it ask for?** For Firefox, all of this is public on addons.mozilla.org (AMO).
 
 ## Option 1: the AMO API v5
