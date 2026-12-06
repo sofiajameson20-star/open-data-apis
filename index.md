@@ -25,7 +25,7 @@ Step-by-step guides with real sample output are in [guides](guides/README.md). P
 Free 500-row samples on Hugging Face:
 
 - [EU legislation (EUR-Lex) sample](https://huggingface.co/datasets/gtmfm-data/eu-legislation-eurlex-sample)
-- [Norway aquaculture licences sample](https://huggingface.co/datasets/gtmfm-data/norway-aquaculture-licences-sample)
+- [Norway aquaculture licences sample](https://huggingface.co/datasets/gtmfm-data/norway-aquaculture-licences-sample) (also on [Kaggle](https://www.kaggle.com/datasets/gtmfmdata/norway-aquaculture-licences-500-row-sample))
 - [Norway restaurant inspections sample](https://huggingface.co/datasets/gtmfm-data/norway-restaurant-inspections-sample)
 
 ## Articles
