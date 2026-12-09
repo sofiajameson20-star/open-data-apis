@@ -1,6 +1,6 @@
 ---
 title: Open Data APIs by GTMFM Data
-description: Clean JSON and CSV from official public data sources – EU legislation, Norwegian restaurant inspections and fish farms, new US LLCs, Wayback Machine snapshots and Firefox add-ons – with guides and Python examples.
+description: Clean JSON and CSV from official public data sources – EU legislation, Norwegian restaurant inspections and fish farms, new US LLCs, Wayback Machine snapshots and Firefox add-ons – plus job feeds from Greenhouse, Lever and Ashby and small developer utilities, with guides and Python examples.
 ---
 
 # Open Data APIs by GTMFM Data
@@ -9,12 +9,24 @@ Ready-made APIs for **official public data** that is hard to download in bulk. E
 
 | Tool | What you get | Price | Docs |
 |---|---|---|---|
-| [EUR-Lex Scraper – EU Legislation API](https://apify.com/andreaajohansen/eur-lex-cellar) | EU regulations and directives with CELEX, dates, in-force status, EuroVoc, PDF links and optional full text | $1 / 1,000 acts + $0.01/run | [Guide](guides/eu-legislation-json.md) · [Python](notebooks/eur_lex_cellar.py) |
-| [Norway Restaurant Inspection Scraper](https://apify.com/andreaajohansen/norway-restaurant-hygiene) | Official food-safety (smilefjes) results for every restaurant in Norway | $2 / 1,000 rows + $0.01/run | [Guide](guides/norway-restaurant-inspections.md) · [Python](notebooks/norway_restaurant_hygiene.py) |
-| [Norway Fish Farm & Aquaculture License Scraper](https://apify.com/andreaajohansen/norway-aquaculture-register) | Salmon and fish farm licences and sites from Fiskeridirektoratet, with GPS | $2 / 1,000 rows + $0.01/run | [Guide](guides/norway-fish-farms.md) · [Python](notebooks/norway_aquaculture_register.py) |
-| [New Business Filings Scraper – Daily New LLC Leads](https://apify.com/andreaajohansen/us-new-business-filings) | Newly registered LLCs and corporations every day (NY, CO, CT, OR) | $1 / 1,000 companies + $0.01/run | [Guide](guides/new-llc-leads.md) · [Python](notebooks/us_new_business_filings.py) |
-| [Wayback Machine Scraper – Snapshots & Archive.org Search](https://apify.com/andreaajohansen/internet-archive-wayback) | Every Wayback Machine capture of a page or domain, plus archive.org search | $1 / 1,000 rows + $0.01/run | [Guide](guides/wayback-machine-snapshots.md) · [Python](notebooks/internet_archive_wayback.py) · [dev.to article](https://dev.to/sofiajameson20star/how-to-list-every-wayback-machine-snapshot-of-a-website-and-export-it-to-csv-2c5n) |
-| [Firefox Extensions Scraper – AMO Users, Ratings & Reviews](https://apify.com/andreaajohansen/firefox-addons-amo) | Firefox add-on users, ratings, reviews, versions and permissions | $1 / 1,000 add-ons + $0.01/run | [Guide](guides/firefox-extension-stats.md) · [Python](notebooks/firefox_addons_amo.py) |
+| [EUR-Lex Scraper – EU Legislation API](https://apify.com/andreaajohansen/eur-lex-cellar) | EU regulations and directives with CELEX, dates, in-force status, EuroVoc, PDF links and optional full text | $1 / 1,000 acts + $0.00005/run | [Guide](guides/eu-legislation-json.md) · [Python](notebooks/eur_lex_cellar.py) |
+| [Norway Restaurant Inspection Scraper](https://apify.com/andreaajohansen/norway-restaurant-hygiene) | Official food-safety (smilefjes) results for every restaurant in Norway | $2 / 1,000 rows + $0.00005/run | [Guide](guides/norway-restaurant-inspections.md) · [Python](notebooks/norway_restaurant_hygiene.py) |
+| [Norway Fish Farm & Aquaculture License Scraper](https://apify.com/andreaajohansen/norway-aquaculture-register) | Salmon and fish farm licences and sites from Fiskeridirektoratet, with GPS | $2 / 1,000 rows + $0.00005/run | [Guide](guides/norway-fish-farms.md) · [Python](notebooks/norway_aquaculture_register.py) |
+| [New Business Filings Scraper – Daily New LLC Leads](https://apify.com/andreaajohansen/us-new-business-filings) | Newly registered LLCs and corporations every day (NY, CO, CT, OR) | $1 / 1,000 companies + $0.00005/run | [Guide](guides/new-llc-leads.md) · [Python](notebooks/us_new_business_filings.py) |
+| [Wayback Machine Scraper – Snapshots & Archive.org Search](https://apify.com/andreaajohansen/internet-archive-wayback) | Every Wayback Machine capture of a page or domain, plus archive.org search | $1 / 1,000 rows + $0.00005/run | [Guide](guides/wayback-machine-snapshots.md) · [Python](notebooks/internet_archive_wayback.py) · [dev.to article](https://dev.to/sofiajameson20star/how-to-list-every-wayback-machine-snapshot-of-a-website-and-export-it-to-csv-2c5n) |
+| [Firefox Extensions Scraper – AMO Users, Ratings & Reviews](https://apify.com/andreaajohansen/firefox-addons-amo) | Firefox add-on users, ratings, reviews, versions and permissions | $1 / 1,000 add-ons + $0.00005/run | [Guide](guides/firefox-extension-stats.md) · [Python](notebooks/firefox_addons_amo.py) |
+
+## Job data and developer utilities
+
+Small tools for job data and everyday data tasks. They use official public APIs (job-board APIs, RDAP) or only the files and URLs you give them. No logins.
+
+| Tool | What you get | Price | Docs |
+|---|---|---|---|
+| [Greenhouse, Lever & Ashby Jobs Scraper – ATS Job Feed API](https://apify.com/andreaajohansen/ats-job-feed) | Open jobs from company career pages on Greenhouse, Lever and Ashby, normalized: title, location, remote, department, salary, dates, apply URL. Filters and a "new jobs only" mode | $6 / 1,000 jobs + $0.00005/run | |
+| [Remote Jobs Scraper – Remote OK, Jobicy & Company Boards](https://apify.com/andreaajohansen/remote-jobs-aggregator) | Remote jobs from Remote OK, Jobicy and remote-first company boards, deduplicated, with source credits | $1 / 1,000 jobs + $0.00005/run | |
+| [Merge, Dedupe & Diff Datasets – CSV, JSON & Apify Data](https://apify.com/andreaajohansen/dataset-merge-dedupe-diff) | Merge files and datasets, remove duplicates by key, or diff two snapshots into added, removed and changed rows | $0.20 / 1,000 output rows + $0.00005/run | |
+| [Bulk File & Image Downloader – URL List or Dataset to Storage](https://apify.com/andreaajohansen/bulk-file-downloader) | Download files and images from a URL list or a dataset field, with status, size, SHA-256 and a download link per file | $1 / 1,000 files + $0.00005/run | |
+| [PDF to Text Extractor – Bulk PDF Text, Pages & Metadata](https://apify.com/andreaajohansen/pdf-text-extractor) | Text from public PDFs, one row per PDF or per page, with page count and metadata; scanned pages flagged | $1.50 / 1,000 PDFs + $0.00005/run | |
 
 ## Guides
 
