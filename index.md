@@ -27,6 +27,8 @@ Small tools for job data and everyday data tasks. They use official public APIs 
 | [Merge, Dedupe & Diff Datasets – CSV, JSON & Apify Data](https://apify.com/andreaajohansen/dataset-merge-dedupe-diff) | Merge files and datasets, remove duplicates by key, or diff two snapshots into added, removed and changed rows | $0.20 / 1,000 output rows + $0.00005/run | |
 | [Bulk File & Image Downloader – URL List or Dataset to Storage](https://apify.com/andreaajohansen/bulk-file-downloader) | Download files and images from a URL list or a dataset field, with status, size, SHA-256 and a download link per file | $1 / 1,000 files + $0.00005/run | |
 | [PDF to Text Extractor – Bulk PDF Text, Pages & Metadata](https://apify.com/andreaajohansen/pdf-text-extractor) | Text from public PDFs, one row per PDF or per page, with page count and metadata; scanned pages flagged | $1.50 / 1,000 PDFs + $0.00005/run | |
+| [Domain Availability Checker – Bulk RDAP, Expiry & Registrar](https://apify.com/andreaajohansen/domain-availability-rdap) | Bulk domain availability, expiry date and registrar via public RDAP | $1 / 1,000 domains + $0.00005/run | |
+| [Bulk URL Status Checker – HTTP Codes, Redirects & Canonical](https://apify.com/andreaajohansen/url-status-redirect-checker) | Bulk HTTP status codes, redirect chains and canonical tags | $0.04 / 1,000 URLs + $0.00005/run | |
 
 ## Guides
 
