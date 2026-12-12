@@ -1,0 +1,115 @@
+{
+  "name": "Daily new remote jobs to webhook",
+  "nodes": [
+    {
+      "parameters": {
+        "rule": {
+          "interval": [
+            {
+              "field": "cronExpression",
+              "expression": "0 7 * * *"
+            }
+          ]
+        }
+      },
+      "id": "every-day-07:00",
+      "name": "Every day 07:00",
+      "type": "n8n-nodes-base.scheduleTrigger",
+      "typeVersion": 1.2,
+      "position": [
+        0,
+        300
+      ]
+    },
+    {
+      "parameters": {
+        "method": "POST",
+        "url": "https://api.apify.com/v2/acts/andreaajohansen~remote-jobs-aggregator/run-sync-get-dataset-items?token=YOUR_TOKEN",
+        "sendBody": true,
+        "specifyBody": "json",
+        "jsonBody": "{\"sources\": [\"remoteok\", \"jobicy\", \"companies\"], \"onlyNewJobs\": true, \"maxItems\": 500}",
+        "options": {
+          "timeout": 300000
+        }
+      },
+      "id": "get-new-remote-jobs-(apify)",
+      "name": "Get new remote jobs (Apify)",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.2,
+      "position": [
+        220,
+        300
+      ]
+    },
+    {
+      "parameters": {
+        "jsCode": "// The Apify endpoint returns a JSON array. Depending on the n8n version it arrives\n// as one item holding the array or as one item per row. This normalises both to one item per row.\nconst out = [];\nfor (const item of $input.all()) {\n  const j = item.json;\n  if (Array.isArray(j)) { for (const row of j) out.push({ json: row }); }\n  else if (j && Array.isArray(j.data)) { for (const row of j.data) out.push({ json: row }); }\n  else { out.push({ json: j }); }\n}\nreturn out;"
+      },
+      "id": "split-results",
+      "name": "Split results into rows",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [
+        660,
+        300
+      ]
+    },
+    {
+      "parameters": {
+        "method": "POST",
+        "url": "https://YOUR_WEBHOOK_URL",
+        "sendBody": true,
+        "specifyBody": "json",
+        "jsonBody": "={{ JSON.stringify($json) }}",
+        "options": {}
+      },
+      "id": "send-to-webhook",
+      "name": "Send to webhook",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.2,
+      "position": [
+        880,
+        300
+      ]
+    }
+  ],
+  "connections": {
+    "Every day 07:00": {
+      "main": [
+        [
+          {
+            "node": "Get new remote jobs (Apify)",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Get new remote jobs (Apify)": {
+      "main": [
+        [
+          {
+            "node": "Split results into rows",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Split results into rows": {
+      "main": [
+        [
+          {
+            "node": "Send to webhook",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    }
+  },
+  "settings": {
+    "executionOrder": "v1"
+  },
+  "pinData": {}
+}

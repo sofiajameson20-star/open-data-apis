@@ -30,6 +30,14 @@ Small tools for job data and everyday data tasks. They use official public APIs 
 | [Domain Availability Checker – Bulk RDAP, Expiry & Registrar](https://apify.com/andreaajohansen/domain-availability-rdap) | Bulk domain availability, expiry date and registrar via public RDAP | $1 / 1,000 domains + $0.00005/run | |
 | [Bulk URL Status Checker – HTTP Codes, Redirects & Canonical](https://apify.com/andreaajohansen/url-status-redirect-checker) | Bulk HTTP status codes, redirect chains and canonical tags | $0.04 / 1,000 URLs + $0.00005/run | |
 
+## Automation templates
+
+Importable [n8n](https://n8n.io) workflows that keep an Actor running on a schedule are in [templates](templates/README.md):
+
+- [Daily US new business filings to Google Sheets](templates/n8n-daily-us-new-business-filings-to-google-sheets.json) with the [New Business Filings Scraper](https://apify.com/andreaajohansen/us-new-business-filings)
+- [New Norway restaurant hygiene results to webhook](templates/n8n-new-restaurant-hygiene-results-to-webhook.json) with the [Norway Restaurant Inspection Scraper](https://apify.com/andreaajohansen/norway-restaurant-hygiene)
+- [Daily new remote jobs to webhook](templates/n8n-daily-new-remote-jobs-to-webhook.json) with the [Remote Jobs Scraper](https://apify.com/andreaajohansen/remote-jobs-aggregator)
+
 ## Guides
 
 Step-by-step guides with real sample output are in [guides](guides/README.md). Python examples using `apify-client` are in [notebooks](notebooks/README.md).
