@@ -22,12 +22,12 @@ Small tools for job data and everyday data tasks. They use official public APIs 
 
 | Tool | What you get | Price | Docs |
 |---|---|---|---|
-| [Greenhouse, Lever & Ashby Jobs Scraper – ATS Job Feed API](https://apify.com/andreaajohansen/ats-job-feed) | Open jobs from company career pages on Greenhouse, Lever and Ashby, normalized: title, location, remote, department, salary, dates, apply URL. Filters and a "new jobs only" mode | $6 / 1,000 jobs + $0.00005/run | |
+| [Greenhouse, Lever & Ashby Jobs Scraper – ATS Job Feed API](https://apify.com/andreaajohansen/ats-job-feed) | Open jobs from company career pages on Greenhouse, Lever and Ashby, normalized: title, location, remote, department, salary, dates, apply URL. Filters and a "new jobs only" mode | $1.50 / 1,000 jobs + $0.00005/run | |
 | [Remote Jobs Scraper – Remote OK, Jobicy & Company Boards](https://apify.com/andreaajohansen/remote-jobs-aggregator) | Remote jobs from Remote OK, Jobicy and remote-first company boards, deduplicated, with source credits | $1 / 1,000 jobs + $0.00005/run | |
 | [Merge, Dedupe & Diff Datasets – CSV, JSON & Apify Data](https://apify.com/andreaajohansen/dataset-merge-dedupe-diff) | Merge files and datasets, remove duplicates by key, or diff two snapshots into added, removed and changed rows | $0.20 / 1,000 output rows + $0.00005/run | |
 | [Bulk File & Image Downloader – URL List or Dataset to Storage](https://apify.com/andreaajohansen/bulk-file-downloader) | Download files and images from a URL list or a dataset field, with status, size, SHA-256 and a download link per file | $1 / 1,000 files + $0.00005/run | |
 | [PDF to Text Extractor – Bulk PDF Text, Pages & Metadata](https://apify.com/andreaajohansen/pdf-text-extractor) | Text from public PDFs, one row per PDF or per page, with page count and metadata; scanned pages flagged | $1.50 / 1,000 PDFs + $0.00005/run | [dev.to article](https://dev.to/sofiajameson20star/pdf-urls-to-text-in-python-one-row-per-page-ready-for-rag-chunking-53ek) |
-| [Domain Availability Checker – Bulk RDAP, Expiry & Registrar](https://apify.com/andreaajohansen/domain-availability-rdap) | Bulk domain availability, expiry date and registrar via public RDAP | $1 / 1,000 domains + $0.00005/run | |
+| [Bulk Domain Availability Checker – RDAP & WHOIS Data, Expiry](https://apify.com/andreaajohansen/domain-availability-rdap) | Bulk domain availability, expiry date and registrar via public RDAP | $1 / 1,000 domains + $0.00005/run | [dev.to article](https://dev.to/sofiajameson20star/bulk-domain-availability-check-in-python-with-rdap-no-api-key-no-whois-parsing-2m4p) |
 | [Bulk URL Status Checker – HTTP Codes, Redirects & Canonical](https://apify.com/andreaajohansen/url-status-redirect-checker) | Bulk HTTP status codes, redirect chains and canonical tags | $0.04 / 1,000 URLs + $0.00005/run | |
 
 ## Automation templates
@@ -55,6 +55,7 @@ Free 500-row samples on Hugging Face:
 - dev.to: [GTMFM Data on dev.to](https://dev.to/sofiajameson20star)
 - dev.to: [New LLCs in Python: pull last week's business filings from 4 state open-data APIs](https://dev.to/sofiajameson20star/new-llcs-in-python-pull-last-weeks-business-filings-from-4-state-open-data-apis-4dpm)
 - dev.to: [PDF URLs to text in Python: one row per page, ready for RAG chunking](https://dev.to/sofiajameson20star/pdf-urls-to-text-in-python-one-row-per-page-ready-for-rag-chunking-53ek)
+- dev.to: [Bulk domain availability check in Python with RDAP (no API key, no WHOIS parsing)](https://dev.to/sofiajameson20star/bulk-domain-availability-check-in-python-with-rdap-no-api-key-no-whois-parsing-2m4p)
 - Postman: [Open Data APIs public workspace](https://www.postman.com/gtmfmdata/open-data-apis-eur-lex-wayback-us-filings-norway-registers)
 - awesome-legal-data: [EUR-Lex Scraper listing (pull request)](https://github.com/openlegaldata/awesome-legal-data/pull/88)
 - Hashnode: [GTMFM Data on Hashnode](https://gtmfmdata.hashnode.dev), including [How to download all EU legislation as JSON](https://gtmfmdata.hashnode.dev/how-to-download-all-eu-legislation-as-json-regulations-directives-decisions)
