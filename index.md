@@ -28,7 +28,7 @@ Small tools for job data and everyday data tasks. They use official public APIs 
 | [Bulk File & Image Downloader – URL List or Dataset to Storage](https://apify.com/andreaajohansen/bulk-file-downloader) | Download files and images from a URL list or a dataset field, with status, size, SHA-256 and a download link per file | $1 / 1,000 files + $0.00005/run | |
 | [PDF to Text Extractor – Bulk PDF Text, Pages & Metadata](https://apify.com/andreaajohansen/pdf-text-extractor) | Text from public PDFs, one row per PDF or per page, with page count and metadata; scanned pages flagged | $1.50 / 1,000 PDFs + $0.00005/run | [dev.to article](https://dev.to/sofiajameson20star/pdf-urls-to-text-in-python-one-row-per-page-ready-for-rag-chunking-53ek) |
 | [Bulk Domain Availability Checker – RDAP & WHOIS Data, Expiry](https://apify.com/andreaajohansen/domain-availability-rdap) | Bulk domain availability, expiry date and registrar via public RDAP | $1 / 1,000 domains + $0.00005/run | [dev.to article](https://dev.to/sofiajameson20star/bulk-domain-availability-check-in-python-with-rdap-no-api-key-no-whois-parsing-2m4p) |
-| [Bulk URL Status Checker – HTTP Codes, Redirects & Canonical](https://apify.com/andreaajohansen/url-status-redirect-checker) | Bulk HTTP status codes, redirect chains and canonical tags | $0.04 / 1,000[HackMD guide](https://hackmd.io/Lt-A6BNUQX-fEKCUB0s2yQ)  URLs + $0.00005/run | |
+| [Bulk URL Status Checker – HTTP Codes, Redirects & Canonical](https://apify.com/andreaajohansen/url-status-redirect-checker) | Bulk HTTP status codes, redirect chains and canonical tags | $0.04 / 1,000 URLs + $0.00005/run | [HackMD guide](https://hackmd.io/Lt-A6BNUQX-fEKCUB0s2yQ) |
 
 ## Guides
 
