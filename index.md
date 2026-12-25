@@ -55,6 +55,7 @@ Free 500-row samples on Hugging Face:
 - Medium: [How to get Norwegian restaurant inspection results as CSV or JSON](https://medium.com/@gddcy6fs/how-to-get-norwegian-restaurant-inspection-results-mattilsynet-smilefjes-as-csv-or-json-377cf20b6b97)
 - [Pulling Public ATS Job Boards (Greenhouse, Lever, Ashby) as Clean JSON in Python](https://telegra.ph/Pulling-Public-ATS-Job-Boards-Greenhouse-Lever-Ashby-as-Clean-JSON-in-Python-12-23)
 - [Bulk PDF Text Extraction: A Quality Checklist for RAG and Search Pipelines](https://rentry.co/yvcg697n)
+- Mataroa: [Building a Free Remote-Jobs Feed from Public JSON APIs (Python Normalization & Deduplication)](https://gtmfmdata.mataroa.blog/blog/building-a-free-remote-jobs-feed-from-public-json-apis-python-normalization-deduplication/)
 
 ## Licence and credits
 
