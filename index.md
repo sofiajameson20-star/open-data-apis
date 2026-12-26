@@ -56,6 +56,7 @@ Free 500-row samples on Hugging Face:
 - [Pulling Public ATS Job Boards (Greenhouse, Lever, Ashby) as Clean JSON in Python](https://telegra.ph/Pulling-Public-ATS-Job-Boards-Greenhouse-Lever-Ashby-as-Clean-JSON-in-Python-12-23)
 - [Bulk PDF Text Extraction: A Quality Checklist for RAG and Search Pipelines](https://rentry.co/yvcg697n)
 - Mataroa: [Building a Free Remote-Jobs Feed from Public JSON APIs (Python Normalization & Deduplication)](https://gtmfmdata.mataroa.blog/blog/building-a-free-remote-jobs-feed-from-public-json-apis-python-normalization-deduplication/)
+- JustPaste.it: [How to Merge, Deduplicate, and Diff Large CSV/JSON Datasets in Python](https://justpaste.it/jrh9e)
 
 ## Licence and credits
 
