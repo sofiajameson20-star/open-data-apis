@@ -57,6 +57,7 @@ Free 500-row samples on Hugging Face:
 - [Bulk PDF Text Extraction: A Quality Checklist for RAG and Search Pipelines](https://rentry.co/yvcg697n)
 - Mataroa: [Building a Free Remote-Jobs Feed from Public JSON APIs (Python Normalization & Deduplication)](https://gtmfmdata.mataroa.blog/blog/building-a-free-remote-jobs-feed-from-public-json-apis-python-normalization-deduplication/)
 - JustPaste.it: [How to Merge, Deduplicate, and Diff Large CSV/JSON Datasets in Python](https://justpaste.it/jrh9e)
+- aNotepad: [Bulk Downloading Files from a CSV or JSON URL List in Python (Retries, SHA-256 Checksums, and Content-Type Validation)](https://anotepad.com/note/read/33dit44d)
 - dev.to: [New LLCs in Python: pull last week's business filings from 4 state open-data APIs](https://dev.to/sofiajameson20star/new-llcs-in-python-pull-last-weeks-business-filings-from-4-state-open-data-apis-4dpm)
 - dev.to: [PDF URLs to text in Python: one row per page, ready for RAG chunking](https://dev.to/sofiajameson20star/pdf-urls-to-text-in-python-one-row-per-page-ready-for-rag-chunking-53ek)
 - dev.to: [Bulk domain availability check in Python with RDAP (no API key, no WHOIS parsing)](https://dev.to/sofiajameson20star/bulk-domain-availability-check-in-python-with-rdap-no-api-key-no-whois-parsing-2m4p)
