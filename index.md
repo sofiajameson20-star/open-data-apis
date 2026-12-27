@@ -57,6 +57,7 @@ Free 500-row samples on Hugging Face:
 - [Bulk PDF Text Extraction: A Quality Checklist for RAG and Search Pipelines](https://rentry.co/yvcg697n)
 - Mataroa: [Building a Free Remote-Jobs Feed from Public JSON APIs (Python Normalization & Deduplication)](https://gtmfmdata.mataroa.blog/blog/building-a-free-remote-jobs-feed-from-public-json-apis-python-normalization-deduplication/)
 - JustPaste.it: [How to Merge, Deduplicate, and Diff Large CSV/JSON Datasets in Python](https://justpaste.it/jrh9e)
+- aNotepad: [Bulk Downloading Files from a CSV or JSON URL List in Python (Retries, SHA-256 Checksums, and Content-Type Validation)](https://anotepad.com/note/read/33dit44d)
 
 ## Licence and credits
 
