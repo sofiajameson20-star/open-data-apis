@@ -58,6 +58,8 @@ Free 500-row samples on Hugging Face:
 - Mataroa: [Building a Free Remote-Jobs Feed from Public JSON APIs (Python Normalization & Deduplication)](https://gtmfmdata.mataroa.blog/blog/building-a-free-remote-jobs-feed-from-public-json-apis-python-normalization-deduplication/)
 - JustPaste.it: [How to Merge, Deduplicate, and Diff Large CSV/JSON Datasets in Python](https://justpaste.it/jrh9e)
 - aNotepad: [Bulk Downloading Files from a CSV or JSON URL List in Python (Retries, SHA-256 Checksums, and Content-Type Validation)](https://anotepad.com/note/read/33dit44d)
+- dpaste: [Norwegian Restaurant Inspection Results (Mattilsynet Smilefjes) as CSV or JSON with Python](https://dpaste.com/3HJSTZ8U7)
+
 
 ## Licence and credits
 
