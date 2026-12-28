@@ -60,7 +60,6 @@ Free 500-row samples on Hugging Face:
 - aNotepad: [Bulk Downloading Files from a CSV or JSON URL List in Python (Retries, SHA-256 Checksums, and Content-Type Validation)](https://anotepad.com/note/read/33dit44d)
 - dpaste: [Norwegian Restaurant Inspection Results (Mattilsynet Smilefjes) as CSV or JSON with Python](https://dpaste.com/3HJSTZ8U7)
 
-
 ## Licence and credits
 
 Code in this repository (the Python examples) is released under the [MIT licence](LICENSE). Data belongs to its publishers and keeps their licences: EUR-Lex / Publications Office of the EU (Decision 2011/833/EU), Mattilsynet (CC BY 4.0), Fiskeridirektoratet (NLOD 2.0), US state open-data portals, the Internet Archive and Mozilla AMO. Not affiliated with any of these organisations.
