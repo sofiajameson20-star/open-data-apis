@@ -59,6 +59,7 @@ Free 500-row samples on Hugging Face:
 - JustPaste.it: [How to Merge, Deduplicate, and Diff Large CSV/JSON Datasets in Python](https://justpaste.it/jrh9e)
 - aNotepad: [Bulk Downloading Files from a CSV or JSON URL List in Python (Retries, SHA-256 Checksums, and Content-Type Validation)](https://anotepad.com/note/read/33dit44d)
 - dpaste: [Norwegian Restaurant Inspection Results (Mattilsynet Smilefjes) as CSV or JSON with Python](https://dpaste.com/3HJSTZ8U7)
+- awesome-nocode-lowcode: [EUR-Lex Scraper listing (pull request)](https://github.com/kairichard/awesome-nocode-lowcode/pull/485)
 - dev.to: [New LLCs in Python: pull last week's business filings from 4 state open-data APIs](https://dev.to/sofiajameson20star/new-llcs-in-python-pull-last-weeks-business-filings-from-4-state-open-data-apis-4dpm)
 - dev.to: [PDF URLs to text in Python: one row per page, ready for RAG chunking](https://dev.to/sofiajameson20star/pdf-urls-to-text-in-python-one-row-per-page-ready-for-rag-chunking-53ek)
 - dev.to: [Bulk domain availability check in Python with RDAP (no API key, no WHOIS parsing)](https://dev.to/sofiajameson20star/bulk-domain-availability-check-in-python-with-rdap-no-api-key-no-whois-parsing-2m4p)
